@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d1c">
+    <meta name="description" content="Portfolio of Kulkarni Varshini, a Computer Science Engineering student exploring data analytics.">
+    <link rel="icon" href="data:,">
+    <title>Kulkarni Varshini — Data Analytics Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation page-width" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Kulkarni Varshini, home">
+          <span class="brand-mark">KV</span>
+          <span class="brand-name">KULKARNI <span>VARSHINI</span></span>
+        </a>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="nav-cta" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section page-width" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE ENGINEERING STUDENT</p>
+          <h1 id="hero-title">Kulkarni<br><span class="gradient-text">Varshini.</span></h1>
+          <p class="hero-intro">Hi, I’m <strong>Kulkarni Varshini</strong> — a Computer Science Engineering student curious about the stories hidden in data.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#about">A little about me <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span class="meta-line"></span>
+            <span>B.Tech student</span>
+            <span class="meta-separator">/</span>
+            <span>Class of 2028</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Illustrated portrait of a woman">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="hero-glow"></div>
+          <div class="portrait-card">
+            <div class="portrait-halo"></div>
+            <div class="portrait">
+              <div class="hair hair-back"></div>
+              <div class="neck"></div>
+              <div class="shoulders"></div>
+              <div class="shirt"></div>
+              <div class="head">
+                <div class="hair-cap"></div>
+                <div class="hair-side hair-left"></div>
+                <div class="hair-side hair-right"></div>
+                <div class="ear ear-left"></div>
+                <div class="ear ear-right"></div>
+                <div class="face">
+                  <span class="brow brow-left"></span>
+                  <span class="brow brow-right"></span>
+                  <span class="eye eye-left"></span>
+                  <span class="eye eye-right"></span>
+                  <span class="nose"></span>
+                  <span class="smile"></span>
+                  <span class="cheek cheek-left"></span>
+                  <span class="cheek cheek-right"></span>
+                </div>
+                <div class="fringe fringe-one"></div>
+                <div class="fringe fringe-two"></div>
+              </div>
+              <span class="earring earring-left"></span>
+              <span class="earring earring-right"></span>
+            </div>
+            <span class="portrait-sparkle sparkle-a">✳</span>
+            <span class="portrait-sparkle sparkle-b">✦</span>
+            <span class="portrait-sparkle sparkle-c">✧</span>
+          </div>
+          <div class="float-card float-card-top"><span class="float-icon">✳</span><span>Curious by nature</span></div>
+          <div class="float-card float-card-bottom"><span class="mini-chart" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Finding patterns<br>in the numbers</span></div>
+          <p class="art-caption">A mind for patterns <span>✦</span></p>
+        </div>
+        <a class="scroll-cue" href="#skills"><span class="scroll-cue-line"></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="skills-section section" id="skills" aria-labelledby="skills-title">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01 / WHAT I WORK WITH</p>
+              <h2 id="skills-title">Skills <span class="gradient-text">Set.</span></h2>
+            </div>
+            <p class="section-note">A growing toolkit for exploring data, finding clarity, and sharing what matters.</p>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card skill-featured">
+              <span class="skill-number">01</span>
+              <div class="skill-icon icon-sql" aria-hidden="true"><span>SQL</span></div>
+              <h3>SQL</h3>
+              <p>Querying data and making sense of structured information.</p>
+              <span class="skill-tag">DATA QUERYING</span>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">02</span>
+              <div class="skill-icon icon-python" aria-hidden="true"><span>Py</span></div>
+              <h3>Python</h3>
+              <p>Building a foundation in data analysis and problem solving.</p>
+              <span class="skill-tag">PROGRAMMING</span>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">03</span>
+              <div class="skill-icon icon-powerbi" aria-hidden="true"><span>▥</span></div>
+              <h3>Power BI</h3>
+              <p>Turning datasets into visual stories and interactive dashboards.</p>
+              <span class="skill-tag">VISUALIZATION</span>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">04</span>
+              <div class="skill-icon icon-excel" aria-hidden="true"><span>▦</span></div>
+              <h3>Microsoft Excel</h3>
+              <p>Organizing, exploring, and communicating data with confidence.</p>
+              <span class="skill-tag">SPREADSHEETS</span>
+            </article>
+            <article class="skill-card">
+              <span class="skill-number">05</span>
+              <div class="skill-icon icon-github" aria-hidden="true"><span>⌘</span></div>
+              <h3>GitHub</h3>
+              <p>Keeping projects organized and sharing work in progress.</p>
+              <span class="skill-tag">VERSION CONTROL</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section section page-width" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / SELECTED WORK</p>
+            <h2 id="projects-title">A closer look at <span class="gradient-text">the data.</span></h2>
+          </div>
+          <span class="work-count">01 PROJECT</span>
+        </div>
+        <article class="project-card">
+          <div class="dashboard-preview">
+            <img src="assets/superstore-sales-dashboard.png" alt="Superstore Sales Dashboard in Power BI, showing order, sales, and customer metrics with category, state, and yearly sales charts">
+          </div>
+          <div class="project-copy">
+            <p class="eyebrow">DATA VISUALIZATION <span class="project-year">· POWER BI DASHBOARD</span></p>
+            <h3>Superstore<br>Sales Dashboard</h3>
+            <p>A Power BI dashboard for exploring sales performance, comparing categories, and making key metrics easier to read at a glance.</p>
+            <div class="project-tools"><span>Microsoft Power BI</span><span>Data storytelling</span></div>
+            <div class="project-foot"><span class="project-index">PROJECT 01</span><span class="project-arrow" aria-hidden="true">↗</span></div>
+          </div>
+        </article>
+        <p class="asset-note"><span>↳</span> Superstore Sales Dashboard · Microsoft Power BI</p>
+      </section>
+
+      <section class="cert-section section" id="certifications" aria-labelledby="certifications-title">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">03 / LEARNING IN PUBLIC</p>
+              <h2 id="certifications-title"><span class="gradient-text">Achievements.</span></h2>
+            </div>
+            <p class="section-note">Each certificate marks a new tool, idea, or skill added to the journey.</p>
+          </div>
+          <div class="cert-grid">
+            <a class="cert-card" href="assets/certificates/sql-for-data-science.pdf" aria-label="Open SQL for Data Science certificate PDF">
+              <div class="cert-art cert-art-teal"><span class="cert-art-label">CERTIFICATE · PDF</span><span class="cert-seal">SQL</span><span class="cert-art-line"></span><span class="cert-art-title">FOR DATA SCIENCE</span><span class="cert-art-foot">CLICK TO VIEW CERTIFICATE ↗</span></div>
+              <div class="cert-info"><span class="cert-index">01</span><div><h3>SQL for Data Science</h3><p>Open certificate PDF ↗</p></div><span class="cert-open" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="cert-card" href="assets/certificates/power-bi-for-beginners.pdf" aria-label="Open Power BI for Beginners certificate PDF">
+              <div class="cert-art cert-art-lavender"><span class="cert-art-label">CERTIFICATE · PDF</span><span class="cert-seal">BI</span><span class="cert-art-line"></span><span class="cert-art-title">POWER BI</span><span class="cert-art-foot">CLICK TO VIEW CERTIFICATE ↗</span></div>
+              <div class="cert-info"><span class="cert-index">02</span><div><h3>Power BI for Beginners</h3><p>Open certificate PDF ↗</p></div><span class="cert-open" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="cert-card" href="assets/certificates/deloitte-data-analytics.pdf" aria-label="Open Deloitte Data Analytics Job Simulation certificate PDF">
+              <div class="cert-art cert-art-coral"><span class="cert-art-label">CAREER SIMULATION · PDF</span><span class="cert-seal">D</span><span class="cert-art-line"></span><span class="cert-art-title">DELOITTE</span><span class="cert-art-foot">CLICK TO VIEW CERTIFICATE ↗</span></div>
+              <div class="cert-info"><span class="cert-index">03</span><div><h3>Data Analytics Job Simulation</h3><p>Deloitte · Open certificate PDF ↗</p></div><span class="cert-open" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="cert-card" href="assets/certificates/python-kaggle.png" aria-label="Open Python certificate image">
+              <div class="cert-art cert-art-teal"><span class="cert-art-label">CERTIFICATE · IMAGE</span><span class="cert-seal">PY</span><span class="cert-art-line"></span><span class="cert-art-title">PYTHON</span><span class="cert-art-foot">CLICK TO VIEW CERTIFICATE ↗</span></div>
+              <div class="cert-info"><span class="cert-index">04</span><div><h3>Python Certification</h3><p>Kaggle · View certificate image ↗</p></div><span class="cert-open" aria-hidden="true">↗</span></div>
+            </a>
+            <a class="cert-card" href="assets/certificates/ms-excel-simplilearn.jpeg" aria-label="Open Introduction to MS Excel certificate image">
+              <div class="cert-art cert-art-teal"><span class="cert-art-label">CERTIFICATE · IMAGE</span><span class="cert-seal">EX</span><span class="cert-art-line"></span><span class="cert-art-title">MICROSOFT EXCEL</span><span class="cert-art-foot">CLICK TO VIEW CERTIFICATE ↗</span></div>
+              <div class="cert-info"><span class="cert-index">05</span><div><h3>Introduction to MS Excel</h3><p>Simplilearn · View certificate image ↗</p></div><span class="cert-open" aria-hidden="true">↗</span></div>
+            </a>
+          </div>
+          <p class="asset-note"><span>↳</span> Select a certificate card to open the full certificate in a new tab.</p>
+        </div>
+      </section>
+
+      <section class="about-section section page-width" id="about" aria-labelledby="about-title">
+        <div class="about-label">
+          <p class="eyebrow">04 / A LITTLE ABOUT ME</p>
+          <span class="about-stamp" aria-hidden="true">STAY<br>CURIOUS <span>✳</span></span>
+        </div>
+        <div class="about-content">
+          <h2 id="about-title">I like asking<br><span class="gradient-text">“what does this tell us?”</span></h2>
+          <p>I’m a Computer Science Engineering student at <strong>Kakatiya Institute of Technology and Science for Women</strong>, pursuing a B.Tech in Computer Science Engineering and graduating in 2028.</p>
+          <p>I’m passionate about data analytics and technology. I enjoy working with data, creating dashboards, and steadily developing my skills in SQL, Python, Excel, and Power BI. I’m excited to keep learning and put thoughtful analysis to practical use.</p>
+          <div class="about-details">
+            <div><span>STUDYING</span><strong>B.Tech · Computer Science Engineering</strong></div>
+            <div><span>COLLEGE</span><strong>Kakatiya Institute of Technology and Science for Women</strong></div>
+            <div><span>CAREER INTEREST</span><strong>Data Analytics</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section page-width" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <div class="contact-orb orb-one"></div>
+          <div class="contact-orb orb-two"></div>
+          <div class="contact-content">
+            <p class="eyebrow">05 / OPEN TO WHAT’S NEXT</p>
+            <h2 id="contact-title">Let’s make sense<br>of <span class="gradient-text">something.</span></h2>
+            <p>I’m always glad to connect with people who care about data, technology, and learning.</p>
+            <div class="contact-links">
+              <a class="button button-primary" href="https://www.linkedin.com/in/varshini-kulkarni-262914422?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+              <a class="button button-outline" href="https://github.com/kulkarnivarshini850" target="_blank" rel="noopener noreferrer">Explore my GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="contact-decoration" aria-hidden="true"><span>DATA</span><i></i><i></i><i></i><i></i><b>✳</b></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">KV</span><span class="brand-name">KULKARNI <span>VARSHINI</span></span></a>
+      <p>Made with curiosity <span>✦</span> © 2026 Kulkarni Varshini</p>
+      <a class="back-top" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
