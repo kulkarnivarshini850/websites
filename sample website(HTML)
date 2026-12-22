@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Website</title>
+  <link rel="stylesheet" href="button.css">
+</head>
+<body>
+  <header id="home">
+    <h1 class="logo">My Website</h1>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <img
+        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80"
+        alt="A bright, welcoming workspace"
+      >
+      <div class="hero-text">
+        <h2>Welcome to My Website</h2>
+        <p>
+          We share useful ideas, creative projects, and helpful services.
+          Explore the website to learn more about what we do.
+        </p>
+        <a class="button" href="#services">Discover More</a>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>What We Do</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Our Projects</h3>
+          <p>See the work and ideas we are creating.</p>
+        </article>
+        <article class="card">
+          <h3>Our Services</h3>
+          <p>Find out how we can help you.</p>
+        </article>
+        <article class="card">
+          <h3>Our Community</h3>
+          <p>Learn about the people we work with.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <h2>Gallery</h2>
+      <p>Take a look at some of our latest projects.</p>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: hello@example.com</p>
+      <a class="button" href="mailto:hello@example.com">Send an Email</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 My Website</p>
+  </footer>
+</body>
+</html>
